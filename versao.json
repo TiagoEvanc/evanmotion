@@ -1,8 +1,8 @@
 {
  "app": "EvanMotion",
- "versao": "1.50.0",
- "data": "2026-12-18",
+ "versao": "1.51.0",
+ "data": "2026-12-21",
  "arquivo": "evanmotion.pacote.json",
- "tamanho": 1251907,
- "notas": "Enviar e Receber as configurações pela internet (engrenagem)."
+ "tamanho": 1275944,
+ "notas": "Meus estilos abrem tambem no After 2024 e 2023 (copias para versoes anteriores)"
 }
