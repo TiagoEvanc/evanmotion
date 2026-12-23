@@ -1,8 +1,8 @@
 {
  "app": "EvanMotion",
- "versao": "1.53.0",
- "data": "2026-12-22",
+ "versao": "1.53.1",
+ "data": "2026-12-23",
  "arquivo": "evanmotion.pacote.json",
- "tamanho": 1292604,
- "notas": "Propriedades do destaque: Mesclar com (camadas escolhidas se destacam juntas, numa cena so)"
+ "tamanho": 1292324,
+ "notas": "Previa ao passar o mouse em Texto e Logos volta a animar (mesmo com as animacoes do Windows desligadas)"
 }
